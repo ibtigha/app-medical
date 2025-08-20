@@ -1,0 +1,70 @@
+# Python/Django
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+.pytest_cache/
+*.egg-info/
+.pytest_cache/
+env/
+venv/
+ENV/
+.venv/
+. env/
+.venv*/
+
+# Django specific
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+.DS_Store
+
+# React/Node.js
+node_modules/
+build/
+dist/
+*.env.local
+*.env.development.local
+*.env.test.local
+*.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# React coverage
+coverage/
+
+# Django coverage
+htmlcov/
+
+# Package manager
+package-lock.json
+yarn.lock
+
+# Environment variables
+.env
+
+# Next.js specific (if using Next.js)
+.next/
+out/
+
+# Temporary files
+*.tmp
+*.temp
